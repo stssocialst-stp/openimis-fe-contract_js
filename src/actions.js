@@ -6,7 +6,7 @@ import {
   formatMutation,
   formatGQLString,
   graphqlWithVariables,
-} from "@openimis/fe-core";
+} from "@stssocialst-stp/fe-core";
 import { APPLY_DEFAULT_VALIDITY_FILTER } from "./constants";
 
 const uuidRegex = 

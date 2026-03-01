@@ -4,7 +4,7 @@ import messages_fr from "./translations/fr.json";
 import reducer from "./reducer";
 import ContractsPage from "./pages/ContractsPage";
 import ContractPage from "./pages/ContractPage"
-import { FormattedMessage } from "@openimis/fe-core";
+import { FormattedMessage } from "@stssocialst-stp/fe-core";
 import ReceiptIcon from "@material-ui/icons/Receipt";
 import { RIGHT_POLICYHOLDERCONTRACT_SEARCH } from "./constants";
 import { ContractDetailsTabLabel, ContractDetailsTabPanel } from "./components/ContractDetailsTab";

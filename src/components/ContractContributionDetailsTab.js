@@ -1,6 +1,6 @@
 import React, { Component } from "react";
 import { Tab } from "@material-ui/core";
-import { formatMessage, PublishedComponent } from "@openimis/fe-core";
+import { formatMessage, PublishedComponent } from "@stssocialst-stp/fe-core";
 import {
     RIGHT_POLICYHOLDERCONTRACT_UPDATE,
     RIGHT_POLICYHOLDERCONTRACT_APPROVE,

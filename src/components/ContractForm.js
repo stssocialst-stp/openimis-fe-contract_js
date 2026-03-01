@@ -18,7 +18,7 @@ import {
     journalize,
     decodeId,
     Helmet,
-} from "@openimis/fe-core";
+} from "@stssocialst-stp/fe-core";
 import { fetchContract, clearContract} from "../actions";
 import {
     UPDATABLE_STATES,

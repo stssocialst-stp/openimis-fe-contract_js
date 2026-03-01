@@ -6,7 +6,7 @@ import {
   dispatchMutationReq,
   dispatchMutationErr,
   dispatchMutationResp,
-} from "@openimis/fe-core";
+} from "@stssocialst-stp/fe-core";
 
 function reducer(
   state = {

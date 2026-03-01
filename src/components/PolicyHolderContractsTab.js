@@ -8,7 +8,7 @@ import {
     historyPush,
     decodeId,
     withHistory
-} from "@openimis/fe-core";
+} from "@stssocialst-stp/fe-core";
 import AddIcon from "@material-ui/icons/Add";
 import {
     RIGHT_POLICYHOLDERCONTRACT_CREATE,

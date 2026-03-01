@@ -1,5 +1,5 @@
 import React, { Component } from "react";
-import { withModulesManager, PublishedComponent, formatMessage } from "@openimis/fe-core";
+import { withModulesManager, PublishedComponent, formatMessage } from "@stssocialst-stp/fe-core";
 import { injectIntl } from "react-intl";
 
 class ContractStatePicker extends Component {

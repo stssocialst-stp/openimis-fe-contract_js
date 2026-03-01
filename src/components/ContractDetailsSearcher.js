@@ -10,7 +10,7 @@ import {
     withTooltip,
     coreConfirm,
     Contributions
-} from "@openimis/fe-core";
+} from "@stssocialst-stp/fe-core";
 import { fetchContractDetails, deleteContractDetails } from "../actions";
 import { bindActionCreators } from "redux";
 import { connect } from "react-redux";

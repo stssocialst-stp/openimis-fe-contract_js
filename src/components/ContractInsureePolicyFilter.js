@@ -1,5 +1,5 @@
 import React, { Component } from "react"
-import { PublishedComponent } from "@openimis/fe-core";
+import { PublishedComponent } from "@stssocialst-stp/fe-core";
 import { Grid } from "@material-ui/core";
 import { withTheme, withStyles } from "@material-ui/core/styles";
 

@@ -6,7 +6,7 @@ import {
     Searcher,
     PublishedComponent,
     decodeId,
-} from "@openimis/fe-core";
+} from "@stssocialst-stp/fe-core";
 import { fetchInsureePolicies } from "../actions";
 import { bindActionCreators } from "redux";
 import { connect } from "react-redux";

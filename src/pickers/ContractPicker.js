@@ -1,5 +1,5 @@
 import React, { useEffect } from "react";
-import { FormattedMessage, SelectInput, decodeId } from "@openimis/fe-core";
+import { FormattedMessage, SelectInput, decodeId } from "@stssocialst-stp/fe-core";
 import { connect } from "react-redux";
 import { bindActionCreators } from "redux";
 import { fetchPickerContracts } from "../actions";
