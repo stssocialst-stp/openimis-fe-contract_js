@@ -309,7 +309,7 @@ class ContractSearcher extends Component {
         return (
             <Fragment>
                 <Searcher
-            quickSearch={{ filterKey: "search", placeholder: "Pesquisar por código, policyholder..." }}
+            quickSearch={{ filterKey: "code_Icontains", placeholder: "Pesquisar por código, policyholder..." }}
             persistFilters
             searcherKey="contract_contracts"
                     module="contact"
