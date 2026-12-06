@@ -59,6 +59,9 @@ class ContractInsureePolicySearcher extends Component {
         } = this.props;
         return (
             <Searcher
+            quickSearch={{ filterKey: "search", placeholder: "Pesquisar por nome, código..." }}
+            persistFilters
+            searcherKey="contract_insuree_policy"
                 module="contract"
                 FilterPane={ContractInsureePolicyFilter}
                 fetch={this.fetch}
